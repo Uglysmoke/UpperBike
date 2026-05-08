@@ -1,0 +1,4 @@
+node_modules/
+.env
+upperbike.db
+.DS_Store
